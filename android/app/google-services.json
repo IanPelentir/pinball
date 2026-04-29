@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835017901264",
+    "project_id": "space-pinball-flutter",
+    "storage_bucket": "space-pinball-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835017901264:android:55574e0e6695d5088d8ad5",
+        "android_client_info": {
+          "package_name": "com.spacepinball.jogo_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnHF-0ddU9sVV0_AhVCmL9_AFYd-nr2Xk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
